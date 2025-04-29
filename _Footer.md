@@ -1,0 +1,1 @@
+> _"The most effective way to do it is to do it." - Amelia Earhart_
